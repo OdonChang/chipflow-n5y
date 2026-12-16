@@ -1650,5 +1650,33 @@
   "spread": -6.6,
   "maxU": 1,
   "maxK": "廣度"
+ },
+ {
+  "date": "2026-12-16",
+  "mode": "BOTTOM",
+  "label": "雨漸歇",
+  "total": 45.3,
+  "s_ext": 3.9,
+  "s_sm": 14.4,
+  "s_lev": 2.1,
+  "s_brd": 25,
+  "idx": 36867,
+  "dev60": -15.4,
+  "f20": -4772,
+  "f5d": -157,
+  "accel": "賣壓持續",
+  "t5d": -55,
+  "trustRatio": -0.9,
+  "trust": "投信轉賣",
+  "margin": 4180,
+  "marginDD": -36,
+  "densityRank": 0.275,
+  "g20": -6.9,
+  "g5": -10.7,
+  "paceRatio": 6.24,
+  "growthPace": "加速破底",
+  "spread": -6.6,
+  "maxU": 1,
+  "maxK": "廣度"
  }
 ]
