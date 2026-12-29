@@ -1874,5 +1874,33 @@
   "spread": -6.1,
   "maxU": 0.566,
   "maxK": "指數位置"
+ },
+ {
+  "date": "2026-12-29",
+  "mode": "BOTTOM",
+  "label": "轉晴",
+  "total": 19.1,
+  "s_ext": 6.6,
+  "s_sm": 5,
+  "s_lev": 1,
+  "s_brd": 6.4,
+  "idx": 38774,
+  "dev60": -8.4,
+  "f20": -134,
+  "f5d": 88,
+  "accel": "轉買",
+  "t5d": -12,
+  "trustRatio": -0.96,
+  "trust": "投信轉賣",
+  "margin": 4185,
+  "marginDD": -35.9,
+  "densityRank": 0.139,
+  "g20": -4,
+  "g5": -2.1,
+  "paceRatio": 2.04,
+  "growthPace": "加速破底",
+  "spread": -2.6,
+  "maxU": 0.664,
+  "maxK": "指數位置"
  }
 ]
